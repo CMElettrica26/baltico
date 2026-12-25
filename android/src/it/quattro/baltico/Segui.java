@@ -21,12 +21,11 @@ public class Segui extends Service implements LocationListener {
     vivo = this;
     LocationManager m = (LocationManager) getSystemService(LOCATION_SERVICE);
     try { m.removeUpdates(this); } catch (Exception e) { }
-    for (String p : new String[] {"fused", "gps", "network"}) try {
+    for (String p : new String[] {"gps", "network", "fused"}) try {
       if (!m.getAllProviders().contains(p)) continue;
-      m.requestLocationUpdates(p, 20000, 15, this);
+      m.requestLocationUpdates(p, 20000, p.equals("gps") ? 0 : 15, this); android.util.Log.i("Baltico", "ascolto " + p);
       Location l = m.getLastKnownLocation(p);
       if (l != null && System.currentTimeMillis() - l.getTime() < 120000) onLocationChanged(l);
-      if (p.equals("fused")) break;
     } catch (Exception e) { android.util.Log.w("Baltico", p, e); }
     return START_STICKY;
   }
@@ -34,7 +33,7 @@ public class Segui extends Service implements LocationListener {
   @Override public void onLocationChanged(Location l) {
     if (l == null) return;
     if (ultima != null && l.getTime() - ultima.getTime() < 60000 && l.getAccuracy() > ultima.getAccuracy() * 3) return;
-    ultima = l; MainActivity.posizione(l);
+    android.util.Log.i("Baltico", "arrivata " + l.getProvider() + " " + Math.round(l.getAccuracy())); ultima = l; MainActivity.posizione(l);
     try {
       SharedPreferences s = U.mem(this); JSONArray a = new JSONArray(s.getString("posti", "[]")); int k = a.length();
       double[] la = new double[k], lo = new double[k], r = new double[k]; boolean[] g = new boolean[k]; long ora = System.currentTimeMillis();
