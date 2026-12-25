@@ -1,0 +1,59 @@
+ACTIVITY MANAGER SERVICES (dumpsys activity services)
+  User 0 active services:
+  * ServiceRecord{8e2b2d2 u0 it.quattro.baltico/.Segui}
+    intent={cmp=it.quattro.baltico/.Segui}
+    packageName=it.quattro.baltico
+    processName=it.quattro.baltico
+    baseDir=/data/app/~~3NuaEwVHmsOUi6G5EA9DcA==/it.quattro.baltico-o6HQzEJvRWK_dhnMf4l21A==/base.apk
+    dataDir=/data/user/0/it.quattro.baltico
+    app=ProcessRecord{297f8e 4475:it.quattro.baltico/u0a192}
+    mAllowWhileInUsePermissionInFgsReason=PROC_STATE_TOP
+    allowUiJobScheduling=true
+    recentCallingPackage=it.quattro.baltico
+    recentCallingUid=10192
+    allowStartForeground=PROC_STATE_TOP
+    startForegroundCount=1
+    infoAllowStartForeground=[callingPackage: it.quattro.baltico; callingUid: 10192; uidState: TOP ; uidBFSL: [BFSL]; intent: Intent { cmp=it.quattro.baltico/.Segui }; code:PROC_STATE_TOP; tempAllowListReason:<null>; targetSdkVersion:34; callerTargetSdkVersion:34; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+    isForeground=true foregroundId=1 types=00000008 foregroundNoti=Notification(channel=segui shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x62 color=0xffa8321f actions=1 vis=PRIVATE)
+    createTime=-10s666ms startingBgTimeout=--
+    lastActivity=-10s665ms restartTime=-10s665ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=1
+ startCommandResult=1
+
+  * ServiceRecord{471cf09 u0 it.quattro.baltico/org.chromium.content.app.SandboxedProcessService0:0}
+    intent={cmp=it.quattro.baltico/org.chromium.content.app.SandboxedProcessService0:0}
+    packageName=it.quattro.baltico
+    processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+    baseDir=/data/app/~~GlldfzbYJBg11xn2HzLlSQ==/com.google.android.webview-hAxSlD3LNm7iEr5NFBDL9w==/WebViewGoogle.apk
+    dataDir=/data/user/0/com.google.android.webview
+    app=ProcessRecord{27173d6 4508:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a192i0}
+    isolationHostProc=ProcessRecord{27173d6 4508:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a192i0}
+    mAllowWhileInUsePermissionInFgsReason=PROC_STATE_TOP
+    allowUiJobScheduling=false
+    recentCallingPackage=it.quattro.baltico
+    recentCallingUid=10192
+    allowStartForeground=PROC_STATE_TOP
+    startForegroundCount=0
+    infoAllowStartForeground=[callingPackage: it.quattro.baltico; callingUid: 10192; uidState: TOP ; uidBFSL: [BFSL]; intent: Intent { cmp=it.quattro.baltico/org.chromium.content.app.SandboxedProcessService0:0 (has extras) }; code:PROC_STATE_TOP; tempAllowListReason:<null>; targetSdkVersion:34; callerTargetSdkVersion:34; startForegroundCount:0; bindFromPackage:null: isBindService:true]
+    createTime=-13s906ms startingBgTimeout=--
+    lastActivity=-13s405ms restartTime=-13s729ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{e232dae CREATE}:
+      intent={cmp=it.quattro.baltico/org.chromium.content.app.SandboxedProcessService0:0}
+      binder=android.os.BinderProxy@f79a74f
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{de07edc ProcessRecord{297f8e 4475:it.quattro.baltico/u0a192}}
+        Per-process Connections:
+          ConnectionRecord{55eed16 u0 CR IMP it.quattro.baltico/org.chromium.content.app.SandboxedProcessService0:0:@7746231 flags=0x80000041}
+          ConnectionRecord{b6327ae u0 CR WPRI it.quattro.baltico/org.chromium.content.app.SandboxedProcessService0:0:@c10829 flags=0x80000021}
+    All Connections:
+      ConnectionRecord{b6327ae u0 CR WPRI it.quattro.baltico/org.chromium.content.app.SandboxedProcessService0:0:@c10829 flags=0x80000021}
+      ConnectionRecord{55eed16 u0 CR IMP it.quattro.baltico/org.chromium.content.app.SandboxedProcessService0:0:@7746231 flags=0x80000041}
+
+  Connection bindings to services:
+  * ConnectionRecord{b6327ae u0 CR WPRI it.quattro.baltico/org.chromium.content.app.SandboxedProcessService0:0:@c10829 flags=0x80000021}
+    binding=AppBindRecord{de07edc it.quattro.baltico/org.chromium.content.app.SandboxedProcessService0:0:it.quattro.baltico}
+    conn=android.os.BinderProxy@c10829 flags=0x80000021
+  * ConnectionRecord{55eed16 u0 CR IMP it.quattro.baltico/org.chromium.content.app.SandboxedProcessService0:0:@7746231 flags=0x80000041}
+    binding=AppBindRecord{de07edc it.quattro.baltico/org.chromium.content.app.SandboxedProcessService0:0:it.quattro.baltico}
+    conn=android.os.BinderProxy@7746231 flags=0x80000041

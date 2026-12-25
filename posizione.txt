@@ -1,0 +1,176 @@
+Location Manager State:
+  User Info:
+    current users: u[0]
+  Location Settings:
+    Location Setting: true
+    Location Allow/Deny Packages:
+    Throttling Allow Packages:
+      com.google.android.gms
+    Emergency Bypass Allow Packages:
+      com.google.android.dialer[*]
+      com.google.android.gms[.thunderbird]
+  Location Providers:
+    passive provider:
+      service: registered
+      listeners:
+        10132/com.google.android.gms[fused_location_provider]/464629D2 Request[PASSIVE, minUpdateInterval=0, hiddenFromAppOps, WorkSource{10132 com.google.android.gms}]
+        10132/com.google.android.gms[network_location_provider]/B1B8C934 Request[PASSIVE, minUpdateInterval=0, hiddenFromAppOps, WorkSource{10132 com.google.android.gms}]
+        1000/android[SensorNotificationService]/4D80330A Request[PASSIVE, minUpdateInterval=+30m0s0ms, minUpdateDistance=100000.0, WorkSource{1000 android}]
+      last location=Location[gps 54.679900,25.286400 hAcc=5.0 et=+1m36s620ms alt=0.0 vAcc=0.5 vel=0.0 sAcc=0.5 bear=0.0 bAcc=30.0 {Bundle[{satellites=0, maxCn0=0, meanCn0=0}]}]
+      enabled=true
+      allowed=true
+      identity=1000/android[LocationService]
+      properties=ProviderProperties[powerUsage=Low, accuracy=Fine]
+    network provider:
+      service: ProviderRequest[@+20s0ms, WorkSource{10192 it.quattro.baltico}]
+      listeners:
+        10192/it.quattro.baltico/1A2BA086 Request[@+20s0ms BALANCED, minUpdateDistance=15.0, WorkSource{10192 it.quattro.baltico}]
+        10126/com.google.android.as/43833785 (COARSE) Request[@+6h0m0s0ms LOW_POWER, minUpdateDistance=100000.0, WorkSource{10126 com.google.android.as}]
+        1000/android[GnssService]/A92046B4 Request[PASSIVE, minUpdateInterval=0, hiddenFromAppOps, WorkSource{1000 android}]
+      last location=null
+      enabled=true
+      allowed=true
+      identity=10132/com.google.android.gms[network_location_provider]
+      extra attribution tags={awareness_provider, activity_recognition_provider, network_location_provider, network_location_calibration, current_semantic_location, fused_location_provider, wearable_flp_shim, geofencer_provider}
+      properties=ProviderProperties[powerUsage=Medium, accuracy=Fine, requires=network, supports=[altitude]]
+      stationary throttled=false (not idle) (not stationary)
+      target service=10132/com.google.android.gms/com.google.android.location.network.NetworkLocationService@2
+      connected=true
+    fused provider:
+      service: ProviderRequest[@+20s0ms, WorkSource{10192 it.quattro.baltico}]
+      listeners:
+        10192/it.quattro.baltico/1A2BA086 Request[@+20s0ms BALANCED, minUpdateDistance=15.0, WorkSource{10192 it.quattro.baltico}]
+      last location=Location[fused 54.679900,25.286400 hAcc=5.0 et=+1m36s620ms alt=0.0 vAcc=0.5 vel=0.0 sAcc=0.5]
+      enabled=true
+      allowed=true
+      identity=10132/com.google.android.gms[fused_location_provider]
+      extra attribution tags={awareness_provider, activity_recognition_provider, network_location_provider, network_location_calibration, current_semantic_location, fused_location_provider, wearable_flp_shim, geofencer_provider}
+      properties=ProviderProperties[powerUsage=Low, accuracy=Fine, supports=[bearing,speed,altitude]]
+      stationary throttled=false (not idle) (not stationary)
+      target service=10132/com.google.android.gms/com.google.android.location.fused.FusedLocationService@1
+      connected=true
+    gps provider:
+      service: ProviderRequest[@+20s0ms, HIGH_ACCURACY, WorkSource{10192 it.quattro.baltico}]
+      listeners:
+        10192/it.quattro.baltico/1A2BA086 Request[@+20s0ms HIGH_ACCURACY, WorkSource{10192 it.quattro.baltico}]
+      last location=Location[gps 54.679900,25.286400 hAcc=5.0 et=+1m36s620ms alt=0.0 vAcc=0.5 vel=0.0 sAcc=0.5 bear=0.0 bAcc=30.0 {Bundle[{satellites=0, maxCn0=0, meanCn0=0}]}]
+      enabled=true
+      allowed=true
+      identity=1000/android[GnssService]
+      properties=ProviderProperties[powerUsage=High, accuracy=Fine, requires=satellite, supports=[bearing,speed,altitude]]
+      stationary throttled=false (not idle) (not stationary)
+      mStarted=true   (changed +34s719ms ago)
+      mBatchingEnabled=true
+      mBatchingStarted=false
+      mBatchSize=4
+      mFixInterval=20000
+      GNSS_KPI_START
+        KPI logging start time: +31s475ms
+        KPI logging end time: +1m46s858ms
+        Number of location reports: 2
+        Percentage location failure: 0.0
+        Number of TTFF reports: 1
+        TTFF mean (sec): 4.444
+        TTFF standard deviation (sec): 0.0
+        Number of position accuracy reports: 2
+        Position accuracy mean (m): 5.0
+        Position accuracy standard deviation (m): 0.0
+        Number of CN0 reports: 116
+        Top 4 Avg CN0 mean (dB-Hz): 30.0
+        Top 4 Avg CN0 standard deviation (dB-Hz): 0.0
+        Total number of sv status messages processed: 696
+        Total number of L5 sv status messages processed: 0
+        Total number of sv status messages processed, where sv is used in fix: 0
+        Total number of L5 sv status messages processed, where sv is used in fix: 0
+        Number of L5 CN0 reports: 0
+        Used-in-fix constellation types: 
+      GNSS_KPI_END
+      Power Metrics
+        Time on battery (min): 0.0
+        Amount of time (while on battery) Top 4 Avg CN0 > 20.0 dB-Hz (min): 0.0
+        Amount of time (while on battery) Top 4 Avg CN0 <= 20.0 dB-Hz (min): 0.0
+        Energy consumed while on battery (mAh): 0.0
+      Hardware Version: 
+  Historical Aggregate Location Provider Data:
+    passive:
+      10132/com.google.android.gms[fused_location_provider]: min/max interval = passive/passive, total/active/foreground duration = +1m5s718ms/+1m5s718ms/+1m5s718ms, locations = 6
+      1000/android[SensorNotificationService]: min/max interval = passive/passive, total/active/foreground duration = +1m11s114ms/+1m11s114ms/+1m11s114ms, locations = 1
+      10132/com.google.android.gms[network_location_provider]: min/max interval = passive/passive, total/active/foreground duration = +57s631ms/+57s624ms/+57s631ms, locations = 6
+    gps:
+      10192/it.quattro.baltico: min/max interval = 20s/20s, total/active/foreground duration = +34s722ms/+34s722ms/+34s722ms, locations = 2
+    fused:
+      10192/it.quattro.baltico: min/max interval = 20s/20s, total/active/foreground duration = +34s713ms/+34s713ms/+34s713ms, locations = 2
+    network:
+      10126/com.google.android.as: min/max interval = 21600s/21600s, total/active/foreground duration = +1m4s501ms/+57s707ms/+1m4s499ms, locations = 0
+      1000/android[GnssService]: min/max interval = passive/passive, total/active/foreground duration = +1m15s363ms/+57s706ms/+1m15s363ms, locations = 0
+      10192/it.quattro.baltico: min/max interval = 20s/20s, total/active/foreground duration = +34s714ms/+34s580ms/+34s714ms, locations = 0
+  GNSS Manager:
+    Capabilities: [SCHEDULING TOTAL_POWER SINGLEBAND_TRACKING_POWER MULTIBAND_TRACKING_POWER SINGLEBAND_ACQUISITION_POWER MULTIBAND_ACQUISITION_POWER OTHER_MODES_POWER]
+    GNSS Hardware Model Name: Android Studio Emulator GPS
+    Status Provider:
+      service: registered
+      listeners:
+        10132/com.google.android.gms[fused_location_provider]/4E44CD66
+        10132/com.google.android.gms[network_location_provider]/FD0CE249
+    Measurements Provider:
+      service: unregistered
+    Navigation Message Provider:
+      service: unregistered
+    Antenna Info Provider:
+      Antenna Infos: null
+      service: unregistered
+  Geofence Manager:
+    service: unregistered
+  Event Log:
+    12-25 16:44:44.672: passive provider [u0] enabled
+    12-25 16:44:45.853: gps provider [u0] enabled
+    12-25 16:44:45.857: network provider +registration 1000/android[GnssService]/A92046B4 -> Request[PASSIVE, minUpdateInterval=0, hiddenFromAppOps, WorkSource{1000 android}]
+    12-25 16:44:46.173: passive provider [u0] enabled
+    12-25 16:44:46.173: gps provider [u0] enabled
+    12-25 16:44:46.824: fused provider [u0] enabled
+    12-25 16:44:47.005: [u0] visible
+    12-25 16:44:50.106: passive provider +registration 1000/android[SensorNotificationService]/4D80330A -> Request[PASSIVE, minUpdateInterval=+30m0s0ms, minUpdateDistance=100000.0, WorkSource{1000 android}]
+    12-25 16:44:50.107: passive provider request = ProviderRequest[@0]
+    12-25 16:44:52.549: fused provider [u0] disabled
+    12-25 16:44:53.048: fused provider [u0] enabled
+    12-25 16:44:55.118: passive provider +registration 10132/com.google.android.gms[fused_location_provider]/D89E7930 -> Request[PASSIVE, minUpdateInterval=0, hiddenFromAppOps, WorkSource{10132 com.google.android.gms}]
+    12-25 16:44:56.719: network provider +registration 10126/com.google.android.as/43833785 -> Request[@+6h0m0s0ms BALANCED, minUpdateDistance=100000.0, WorkSource{10126 com.google.android.as}]
+    12-25 16:45:03.204: passive provider +registration 10132/com.google.android.gms[network_location_provider]/BBD82D2D -> Request[PASSIVE, minUpdateInterval=0, hiddenFromAppOps, WorkSource{10132 com.google.android.gms}]
+    12-25 16:45:03.375: network provider [u0] enabled
+    12-25 16:45:03.383: network provider request = ProviderRequest[@+6h0m0s0ms, LOW_POWER, WorkSource{10126 com.google.android.as}]
+    12-25 16:45:26.497: gps provider +registration 10192/it.quattro.baltico/1A2BA086 -> Request[@+20s0ms HIGH_ACCURACY, WorkSource{10192 it.quattro.baltico}]
+    12-25 16:45:26.500: gps provider request = ProviderRequest[@+20s0ms, HIGH_ACCURACY, WorkSource{10192 it.quattro.baltico}]
+    12-25 16:45:26.506: network provider +registration 10192/it.quattro.baltico/1A2BA086 -> Request[@+20s0ms BALANCED, minUpdateDistance=15.0, WorkSource{10192 it.quattro.baltico}]
+    12-25 16:45:26.506: network provider request = ProviderRequest[@+20s0ms, WorkSource{10192 it.quattro.baltico}]
+    12-25 16:45:26.507: fused provider +registration 10192/it.quattro.baltico/1A2BA086 -> Request[@+20s0ms BALANCED, minUpdateDistance=15.0, WorkSource{10192 it.quattro.baltico}]
+    12-25 16:45:26.507: fused provider request = ProviderRequest[@+20s0ms, WorkSource{10192 it.quattro.baltico}]
+    12-25 16:45:30.958: gps provider received location[1]
+    12-25 16:45:30.961: gps provider delivered location[1] to 10192/it.quattro.baltico/1A2BA086
+    12-25 16:45:30.962: passive provider delivered location[1] to 10132/com.google.android.gms[fused_location_provider]/D89E7930
+    12-25 16:45:30.963: passive provider delivered location[1] to 10132/com.google.android.gms[network_location_provider]/BBD82D2D
+    12-25 16:45:30.964: passive provider delivered location[1] to 1000/android[SensorNotificationService]/4D80330A
+    12-25 16:45:30.972: fused provider received location[1]
+    12-25 16:45:30.972: fused provider delivered location[1] to 10192/it.quattro.baltico/1A2BA086
+    12-25 16:45:30.972: passive provider delivered location[1] to 10132/com.google.android.gms[fused_location_provider]/D89E7930
+    12-25 16:45:30.972: passive provider delivered location[1] to 10132/com.google.android.gms[network_location_provider]/BBD82D2D
+    12-25 16:45:50.983: gps provider received location[1]
+    12-25 16:45:50.983: gps provider delivered location[1] to 10192/it.quattro.baltico/1A2BA086
+    12-25 16:45:50.983: passive provider delivered location[1] to 10132/com.google.android.gms[fused_location_provider]/D89E7930
+    12-25 16:45:50.984: passive provider delivered location[1] to 10132/com.google.android.gms[network_location_provider]/BBD82D2D
+    12-25 16:45:50.994: fused provider received location[1]
+    12-25 16:45:51.005: fused provider delivered location[1] to 10192/it.quattro.baltico/1A2BA086
+    12-25 16:45:51.005: passive provider delivered location[1] to 10132/com.google.android.gms[fused_location_provider]/D89E7930
+    12-25 16:45:51.005: passive provider delivered location[1] to 10132/com.google.android.gms[network_location_provider]/BBD82D2D
+    12-25 16:45:54.536: passive provider -registration 10132/com.google.android.gms[fused_location_provider]/D89E7930
+    12-25 16:45:54.542: passive provider -registration 10132/com.google.android.gms[network_location_provider]/BBD82D2D
+    12-25 16:45:54.920: passive provider +registration 10132/com.google.android.gms[fused_location_provider]/464629D2 -> Request[PASSIVE, minUpdateInterval=0, hiddenFromAppOps, WorkSource{10132 com.google.android.gms}]
+    12-25 16:45:54.920: passive provider delivered location[1] to 10132/com.google.android.gms[fused_location_provider]/464629D2
+    12-25 16:45:54.927: passive provider +registration 10132/com.google.android.gms[network_location_provider]/B1B8C934 -> Request[PASSIVE, minUpdateInterval=0, hiddenFromAppOps, WorkSource{10132 com.google.android.gms}]
+    12-25 16:45:54.927: passive provider delivered location[1] to 10132/com.google.android.gms[network_location_provider]/B1B8C934
+    12-25 16:45:55.080: network provider [u0] disabled
+    12-25 16:45:55.081: network provider request = ProviderRequest[OFF]
+    12-25 16:45:55.215: network provider [u0] enabled
+    12-25 16:45:55.216: network provider request = ProviderRequest[@+20s0ms, WorkSource{10192 it.quattro.baltico}]
+    12-25 16:45:55.442: fused provider received location[1]
+    12-25 16:45:55.442: passive provider delivered location[1] to 10132/com.google.android.gms[fused_location_provider]/464629D2
+    12-25 16:45:55.442: passive provider delivered location[1] to 10132/com.google.android.gms[network_location_provider]/B1B8C934

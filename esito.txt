@@ -1,0 +1,15 @@
+OK installata
+OK pagina aperta e sicura
+OK servizio in primo piano
+OK tipo posizione
+OK notifica fissa
+OK posizione alla pagina
+OK niente doppione con app aperta
+OK avviso a schermo spento
+OK un solo avviso per posto
+OK avvisi programmati
+OK avviso del programma a schermo spento
+OK apre la scheda
+OK dati conservati
+OK nessun arresto
+OK avvisi dopo il riavvio

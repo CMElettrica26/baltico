@@ -1,0 +1,13 @@
+12-25 16:52:36.586   522   522 I PackageManager: /data/app/~~3NuaEwVHmsOUi6G5EA9DcA==/it.quattro.baltico-o6HQzEJvRWK_dhnMf4l21A== changed; collecting certs
+12-25 16:52:38.308   522   579 D SystemServerTimingAsync: InitThreadPoolExec:Update app-ops uidState in case package it.quattro.baltico changed
+12-25 16:52:38.308   522   579 D SystemServerInitThreadPool: Started executing Update app-ops uidState in case package it.quattro.baltico changed
+12-25 16:52:38.309   522   579 D SystemServerInitThreadPool: Finished executing Update app-ops uidState in case package it.quattro.baltico changed
+12-25 16:52:38.309   522   579 V SystemServerTimingAsync: InitThreadPoolExec:Update app-ops uidState in case package it.quattro.baltico changed took to complete: 1ms
+12-25 16:52:39.063   522   522 V StorageManagerService: Package it.quattro.baltico does not have legacy storage
+12-25 16:53:03.398   522   550 I ActivityManager: Start proc 3532:it.quattro.baltico/u0a192 for broadcast {it.quattro.baltico/it.quattro.baltico.Avvisi}
+12-25 16:53:03.835  3532  3532 W ziparchive: Unable to open '/data/app/~~3NuaEwVHmsOUi6G5EA9DcA==/it.quattro.baltico-o6HQzEJvRWK_dhnMf4l21A==/base.dm': No such file or directory
+12-25 16:53:03.835  3532  3532 W ziparchive: Unable to open '/data/app/~~3NuaEwVHmsOUi6G5EA9DcA==/it.quattro.baltico-o6HQzEJvRWK_dhnMf4l21A==/base.dm': No such file or directory
+12-25 16:53:03.837  3532  3532 D nativeloader: Configuring clns-6 for other apk /data/app/~~3NuaEwVHmsOUi6G5EA9DcA==/it.quattro.baltico-o6HQzEJvRWK_dhnMf4l21A==/base.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~3NuaEwVHmsOUi6G5EA9DcA==/it.quattro.baltico-o6HQzEJvRWK_dhnMf4l21A==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/it.quattro.baltico
+12-25 16:53:03.857  3532  3532 V GraphicsEnvironment: ANGLE GameManagerService for it.quattro.baltico: false
+12-25 16:53:03.857  3532  3532 V GraphicsEnvironment: it.quattro.baltico is not listed in per-application setting
+12-25 16:53:33.587   522   602 D ActivityManager: freezing 3532 it.quattro.baltico
