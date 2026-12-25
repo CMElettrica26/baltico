@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources><color name="r">#ffa8321f</color><style name="App" parent="@android:style/Theme.Material.Light.NoActionBar"><item name="android:statusBarColor">@color/r</item><item name="android:windowBackground">@color/r</item><item name="android:colorAccent">@color/r</item></style></resources>
